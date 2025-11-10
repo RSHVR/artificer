@@ -1,15 +1,14 @@
-```
-title: Artificer v1 - IKEA Product Image and Measurements Extractor
+---
+title: Artificer - IKEA Product Extractor
 emoji: 🛋️
-colorFrom: blue
-colorTo: yellow
+colorFrom: indigo
+colorTo: blue
 sdk: gradio
 sdk_version: 4.0.0
-app_file: app.py
-short_description: Artificer's version 1 is a Gradio-based web application that extracts product images, measurements, and materials information from IKEA product pages.
-pinned: true
+app_file: gradio_app.py
+pinned: false
 license: mit
-```
+---
 
 # 🛋️ Artificer: Image-to-blueprints generation for woodworking projects
 
